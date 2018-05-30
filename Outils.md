@@ -2,10 +2,9 @@
 
 ## grid  
             
-* http://getbootstrap.com/docs/4.0/layout/grid/
+* http://getbootstrap.com/docs/4.0/layout/grid/  
 
-
-## formulaires 
+## formulaires  
 
             
 * http://getbootstrap.com/docs/4.0/components/forms/
